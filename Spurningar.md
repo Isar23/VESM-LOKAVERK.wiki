@@ -29,3 +29,4 @@
 7.  Project 6: Light Theremin (hátalari og ljósviðnám) í [TinkerCad Projects](https://www.tinkercad.com/learn/circuits/projects)
     1. _Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?_
     1. _Tíðni (e. frequnzy) er mæld í Hertz (Hz). Útskýrðu hvernig það er gert._
+https://www.tinkercad.com/things/gTjjmq36FKe
